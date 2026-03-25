@@ -1,0 +1,14 @@
+Mesma função => npm add typescript tsx prisma -D 
+                npm install -D typescript tsx prisma
+
+Melhorar editor => npm install fastfy @prisma/client
+
+Coração do typescript => npx tsc --init
+
+No package.json, mudar o "type" para molude
+
+DDL - Montar os scripts do DB
+
+Comando de execução => npx prisma init --datasource-provider sqlite --output ../generated/prisma
+
+npx prisma migrate dev --name init
