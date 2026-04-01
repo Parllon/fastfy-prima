@@ -1,14 +1,26 @@
-Mesma função => npm add typescript tsx prisma -D 
-                npm install -D typescript tsx prisma
+npm add typescript tsx prisma -D
 
-Melhorar editor => npm install fastfy @prisma/client
+add => alias oara o install
+-D => pacotes como devDependencies
 
-Coração do typescript => npx tsc --init
 
-No package.json, mudar o "type" para molude
+npm install -D typescript tsx prisma  // equivalente a linha #1
 
-DDL - Montar os scripts do DB
+// melhorar autocomplete no editor
+npm install -D @types/node
 
-Comando de execução => npx prisma init --datasource-provider sqlite --output ../generated/prisma
+// Coração do typescript 
+npx tsc --init
+
+// Executando o prisma 
+
+npx prisma init --datasource-provider sqlite --output ../generated/prisma
+
 
 npx prisma migrate dev --name init
+
+Instalndo o prisma/client
+npm install @prisma/client
+
+npm install fastify 
+
